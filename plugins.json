@@ -214,6 +214,30 @@
           }
         }
       ]
+    },
+    {
+      "id": "terminal-helper",
+      "name": "Terminal Helper",
+      "description": "sudo password per host: copy it, or type it after confirmation in any SSH tab. Snippets that run on several hosts, each in its own terminal tab.",
+      "author": "Platin117",
+      "homepage": "https://github.com/Platin117/sshpilot-terminal-helper",
+      "latestVersion": "0.4.0",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "api_version": 1,
+          "permissions": [
+            "ui",
+            "keyring",
+            "connections",
+            "process"
+          ],
+          "package": {
+            "downloadUrl": "https://github.com/Platin117/sshpilot-terminal-helper/releases/download/v0.4.0/terminal-helper.zip",
+            "checksumUrl": "https://github.com/Platin117/sshpilot-terminal-helper/releases/download/v0.4.0/terminal-helper.zip.sha256"
+          }
+        }
+      ]
     }
   ],
   "disabledPlugins": [
