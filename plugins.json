@@ -29,8 +29,24 @@
       "description": "Provision easyenv.io dev workspaces and open them as SSH connections.",
       "author": "mfat",
       "homepage": "https://github.com/mfat/sshpilot-easyenv",
-      "latestVersion": "2.6.0",
+      "latestVersion": "2.7.0",
       "versions": [
+        {
+          "version": "2.7.0",
+          "api_version": 1,
+          "permissions": [
+            "network",
+            "filesystem",
+            "process",
+            "keyring",
+            "connections",
+            "ui"
+          ],
+          "package": {
+            "downloadUrl": "https://github.com/mfat/sshpilot-easyenv/releases/download/v2.7.0/easyenv-workspaces.zip",
+            "checksumUrl": "https://github.com/mfat/sshpilot-easyenv/releases/download/v2.7.0/easyenv-workspaces.zip.sha256"
+          }
+        },
         {
           "version": "2.6.0",
           "api_version": 1,
