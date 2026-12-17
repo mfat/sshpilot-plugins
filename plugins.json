@@ -5,11 +5,22 @@
     {
       "id": "aws-ssm",
       "name": "AWS SSM",
-      "description": "Open AWS Session Manager shells as a protocol (no inbound SSH needed).",
+      "description": "Open AWS Session Manager shells (no inbound SSH needed). Requires AWS CLI v2 and Amazon's Session Manager plugin.",
       "author": "mfat",
       "homepage": "https://github.com/mfat/sshpilot-aws-ssm",
-      "latestVersion": "1.0.2",
+      "latestVersion": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "api_version": 1,
+          "permissions": [
+            "process"
+          ],
+          "package": {
+            "downloadUrl": "https://github.com/mfat/sshpilot-aws-ssm/releases/download/v1.1.0/aws-ssm.zip",
+            "checksumUrl": "https://github.com/mfat/sshpilot-aws-ssm/releases/download/v1.1.0/aws-ssm.zip.sha256"
+          }
+        },
         {
           "version": "1.0.2",
           "api_version": 1,
