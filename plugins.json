@@ -29,8 +29,24 @@
       "description": "Create easyenv.io labs and open their machines as SSH connections.",
       "author": "mfat",
       "homepage": "https://github.com/mfat/sshpilot-easyenv",
-      "latestVersion": "2.8.0",
+      "latestVersion": "2.8.1",
       "versions": [
+        {
+          "version": "2.8.1",
+          "api_version": 1,
+          "permissions": [
+            "network",
+            "filesystem",
+            "process",
+            "keyring",
+            "connections",
+            "ui"
+          ],
+          "package": {
+            "downloadUrl": "https://github.com/mfat/sshpilot-easyenv/releases/download/v2.8.1/easyenv-workspaces.zip",
+            "checksumUrl": "https://github.com/mfat/sshpilot-easyenv/releases/download/v2.8.1/easyenv-workspaces.zip.sha256"
+          }
+        },
         {
           "version": "2.8.0",
           "api_version": 1,
